@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logout</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-amber-50">
+    <div class="form-container">
+        <h2 class="text-2xl font-bold text-gray-800">Logout Successful</h2>
+        <p class="message-success text-center mt-4">You have been successfully logged out.</p>
+        <div class="text-center mt-6">
+             <a href="login.html" target="rightFrame" class="text-blue-600 hover:underline">Login Again</a>
+        </div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // --- FIX: Only remove the login status, not the entire database ---
+            localStorage.removeItem('isLoggedIn');
+            
+            // In a real application, you would also clear session data on the server
+            // Notify the parent window to update the auth links in the header
+            window.parent.postMessage('user-logged-out', '*');
+        });
+    </script>
+</body>
+</html>

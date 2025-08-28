@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-amber-50">
+    <div class="inner-page-container">
+        <h2>My Orders</h2>
+
+        <div class="orders-container">
+            <div class="order-card">
+                <div class="order-card-header">
+                    <h3>Order #ORD123456</h3>
+                    <span class="px-3 py-1 text-sm font-semibold rounded-full status-shipped">Shipped</span>
+                </div>
+                <div class="order-card-body">
+                    <div class="order-detail">
+                        <span class="label">Date</span>
+                        <p class="value">June 15, 2024</p>
+                    </div>
+                    <div class="order-detail">
+                        <span class="label">Total</span>
+                        <p class="value">₹250.00</p>
+                    </div>
+                    <div class="order-detail">
+                        <span class="label">Items</span>
+                        <p class="value">3</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-header">
+                    <h3>Order #ORD123455</h3>
+                    <span class="px-3 py-1 text-sm font-semibold rounded-full status-delivered">Delivered</span>
+                </div>
+                 <div class="order-card-body">
+                    <div class="order-detail">
+                        <span class="label">Date</span>
+                        <p class="value">June 10, 2024</p>
+                    </div>
+                    <div class="order-detail">
+                        <span class="label">Total</span>
+                        <p class="value">₹155.50</p>
+                    </div>
+                     <div class="order-detail">
+                        <span class="label">Items</span>
+                        <p class="value">2</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <p class="mt-8 text-center text-gray-500">This is a simulation. In a real application, this page would display your actual order history.</p>
+    </div>
+</body>
+</html>
